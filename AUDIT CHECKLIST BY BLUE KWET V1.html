@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>360° Business Audit Checklist By BLUE KWET Consulting</title>
+    <!-- Tailwind CSS for sleek, clean, modern UI styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .score-btn.active {
+            background-color: #2563eb;
+            color: white;
+            border-color: #2563eb;
+        }
+        /* Print optimization styles */
+        @media print {
+            body {
+                background-color: #ffffff;
+                color: #000000;
+            }
+            .no-print {
+                display: none !important;
+            }
+            header {
+                background: #1e3a8a !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .score-btn {
+                border: 1px solid #cbd5e1 !important;
+            }
+            .score-btn.active {
+                background-color: #2563eb !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            #resultModal {
+                display: block !important;
+                border: none !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+                margin-top: 20px !important;
+            }
+            .sticky {
+                position: relative !important;
+                bottom: auto !important;
+                box-shadow: none !important;
+                background-color: #111827 !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased min-h-screen pb-12">
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r header-gradient bg-blue-900 text-white py-10 px-4 shadow-md text-center">
+        <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight">360° Business Audit Checklist By BLUE KWET Consulting</h1>
+        <p class="text-blue-200 mt-2 text-lg font-medium">Diagnose Before You Grow</p>
+        <p class="text-sm text-blue-300 mt-1 max-w-2xl mx-auto">For: SME owners, founders, family businesses, retail owners, restaurants, service businesses, trading companies, education businesses, franchise owners, and growing startups.</p>
+    </header>
+
+    <!-- Scoring Guide Reference Card (Styled to be Bold & Highly Attractive) -->
+    <main class="max-w-4xl mx-auto px-4 mt-8">
+        <div class="bg-gradient-to-br from-blue-900 to-indigo-950 rounded-2xl p-6 shadow-xl border border-blue-800 mb-8 text-white">
+            <div class="flex items-center gap-3 border-b border-blue-700/50 pb-4 mb-4">
+                <div class="p-2 bg-blue-600 rounded-lg shadow-inner">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h2 class="font-black text-xl uppercase tracking-wider text-white">Scoring Guide Framework</h2>
+                    <p class="text-xs text-blue-300 font-medium">Rate each parameter objectively based on current operational realities</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+                <div class="p-4 bg-white/10 rounded-xl border border-white/10 backdrop-blur-xs transition-all hover:bg-white/15">
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-red-500 font-black text-lg text-white mb-2 shadow-md">0</span>
+                    <p class="font-bold text-white text-base leading-snug">Not Available</p>
+                    <p class="text-xs text-blue-200 mt-0.5 font-medium">Completely missing or not followed at all.</p>
+                </div>
+                <div class="p-4 bg-white/10 rounded-xl border border-white/10 backdrop-blur-xs transition-all hover:bg-white/15">
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-amber-500 font-black text-lg text-white mb-2 shadow-md">1</span>
+                    <p class="font-bold text-white text-base leading-snug">Exists Informally</p>
+                    <p class="text-xs text-blue-200 mt-0.5 font-medium">Practiced verbally but not documented.</p>
+                </div>
+                <div class="p-4 bg-white/10 rounded-xl border border-white/10 backdrop-blur-xs transition-all hover:bg-white/15">
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-blue-500 font-black text-lg text-white mb-2 shadow-md">2</span>
+                    <p class="font-bold text-white text-base leading-snug">Documented Only</p>
+                    <p class="text-xs text-blue-200 mt-0.5 font-medium">SOP exists but is not consistently followed.</p>
+                </div>
+                <div class="p-4 bg-white/10 rounded-xl border border-white/10 backdrop-blur-xs transition-all hover:bg-white/15">
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-emerald-500 font-black text-lg text-white mb-2 shadow-md">3</span>
+                    <p class="font-bold text-white text-base leading-snug">Optimized Structure</p>
+                    <p class="text-xs text-blue-200 mt-0.5 font-medium">Documented, followed, reviewed, & improved.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Checklist Form -->
+        <form id="auditForm" onsubmit="event.preventDefault();">
+            
+            <!-- Core Sections Containers generated via Javascript for absolute accuracy -->
+            <div id="coreSectionsSpace" class="space-y-6"></div>
+
+            <!-- Dynamic Business-Type Add-On Section -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mt-8 page-break-before">
+                <div class="border-b border-gray-100 pb-4 mb-4">
+                    <h2 class="text-xl font-bold text-gray-900">Business-Type Add-On Checklist</h2>
+                    <p class="text-xs text-gray-500 mt-1 mb-3">Select your specific industry vertical. Only one type can be selected and active at a time.</p>
+                    <label for="businessTypeSelect" class="block text-sm font-semibold text-gray-700 mb-1 no-print">Select Industry Segment:</label>
+                    <select id="businessTypeSelect" class="w-full md:w-80 bg-white border border-gray-300 rounded-lg p-2.5 shadow-sm focus:border-blue-500 focus:ring-1 focus:ring-blue-500 font-medium text-gray-700" onchange="renderAddOnSection()">
+                        <option value="">-- Choose Business Type --</option>
+                        <option value="retail">A. Retail / Supermarket / Trading Business</option>
+                        <option value="restaurant">B. Restaurant / Café / QSR</option>
+                        <option value="service">C. Service Business</option>
+                        <option value="education">D. Education / Training Business</option>
+                        <option value="manufacturing">E. Manufacturing / Production Business</option>
+                        <option value="franchise">F. Franchise / Multi-Branch Business</option>
+                    </select>
+                </div>
+                <div id="addonSectionSpace">
+                    <p class="text-sm text-gray-400 italic py-4 text-center">Please choose an industry from the dropdown menu above to fill out your add-on metrics.</p>
+                </div>
+            </div>
+
+            <!-- Sticky Real-time Calculation Summary Bar -->
+            <div class="bg-gray-900 text-white rounded-xl p-5 mt-8 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4 sticky bottom-4 z-40 border border-gray-800">
+                <div>
+                    <h3 class="text-sm uppercase tracking-wider text-gray-400 font-bold">Live Running Score Breakdown</h3>
+                    <p class="text-xs text-gray-400 mt-0.5">Core Sections Total: <span id="liveCoreTotal" class="text-white font-bold">0</span> | Add-on Total: <span id="liveAddonTotal" class="text-white font-bold">0</span></p>
+                </div>
+                <div class="flex items-center gap-4 flex-wrap w-full sm:w-auto justify-end">
+                    <div class="text-center sm:text-right mr-2">
+                        <span class="text-xs text-gray-400 block uppercase font-bold">Grand Total Score</span>
+                        <span id="liveGrandTotal" class="text-3xl font-black text-blue-400">0</span>
+                    </div>
+                    <button type="button" onclick="calculateFinalResult()" class="bg-blue-600 hover:bg-blue-500 transition-colors text-white font-bold px-5 py-3 rounded-lg shadow cursor-pointer text-sm tracking-wide uppercase">
+                        Generate Audit Results
+                    </button>
+                </div>
+            </div>
+        </form>
+
+        <!-- Final Results & Interpretation Modal View -->
+        <div id="resultModal" class="hidden bg-white rounded-xl shadow-xl border-2 border-blue-600 p-6 mt-8 transition-all scroll-mt-6">
+            <div class="flex items-center justify-between border-b border-gray-200 pb-3 mb-4">
+                <h2 class="text-2xl font-black text-gray-900">Your Business Diagnostic Report</h2>
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="window.print()" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-2 rounded-lg text-sm shadow cursor-pointer flex items-center gap-2 transition-colors uppercase tracking-wider no-print">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 17h2a2 2 0 002-2v-3a2 2 0 00-2-2H5a2 2 0 00-2 2v3a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                        </svg>
+                        Print / Download PDF
+                    </button>
+                    <span class="text-xs bg-blue-100 text-blue-800 font-bold px-2.5 py-2 rounded-full uppercase">Complete Analysis</span>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+                <div class="bg-gray-50 p-4 rounded-lg text-center border border-gray-100">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500 block">Achieved Score</span>
+                    <span id="modalScore" class="text-5xl font-black text-blue-600 block my-1">0</span>
+                    <span class="text-xs text-gray-400 font-medium">Out of maximum possible points</span>
+                </div>
+                <div class="bg-gray-50 p-4 rounded-lg md:col-span-2 border border-gray-100 flex flex-col justify-center">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500 block">Business Standing</span>
+                    <span id="modalCondition" class="text-2xl font-extrabold text-gray-900 mt-1 block">---</span>
+                    <p id="modalMeaning" class="text-sm text-gray-600 mt-2 leading-relaxed">---</p>
+                </div>
+            </div>
+
+            <!-- Dynamic Strategic Message / Call to action tracking BLUE KWET guidelines -->
+            <div class="bg-blue-50 rounded-lg p-5 border border-blue-100">
+                <h4 class="font-bold text-blue-900 mb-1 text-sm uppercase">Next Strategic Steps for the Founder</h4>
+                <p class="text-sm text-blue-800 leading-relaxed mb-4">
+                    A business audit is not about finding mistakes. It is about finding clarity. Before you invest more money, open a new branch, hire more people, or launch a new strategy, understand what is really happening inside your operating ecosystem.
+                </p>
+                
+                <!-- Company Brochure Download Link Box -->
+                <div class="bg-white border border-blue-200 rounded-lg p-3.5 mb-4 flex items-center justify-between shadow-xs">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-6 h-6 text-blue-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                        <div>
+                            <p class="text-sm font-bold text-gray-900">BLUE KWET Corporate Brochure</p>
+                            <p class="text-xs text-gray-500">Learn more about our strategic growth frameworks.</p>
+                        </div>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1gYge5ylvzvyHLIYERzY3sNy5jN8WJ8dk/view?usp=drive_link" target="_blank" class="bg-white hover:bg-gray-50 text-blue-600 border border-blue-600 text-xs font-bold px-3 py-2 rounded transition-colors uppercase tracking-wider no-print">
+                        View Brochure
+                    </a>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pt-3 border-t border-blue-200 text-xs text-blue-900/80">
+                    <div class="max-w-md">
+                        <span class="font-bold">BLUE KWET Consulting</span> helps SME owners diagnose business gaps, build systems, improve financial control, strengthen accountability, and scale with structure.
+                    </div>
+                    <a href="tel:+918089219831" class="bg-blue-600 hover:bg-blue-500 transition-colors text-white font-black px-4 py-2.5 rounded shadow shrink-0 tracking-wider text-center block w-full sm:w-auto">
+                        CALL TO EXPEDITE ANALYSIS - 918089219831
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Source Dataset and logic orchestration script -->
+    <script>
+        // Core checklist metrics array compiled directly from source document sections
+        const coreSectionsData = [
+            {
+                id: 1,
+                title: "1. Business Clarity Audit",
+                checkpoints: [
+                    "The business has a clear vision and direction for the next 1–3 years.",
+                    "The owner knows exactly which products/services are profitable.",
+                    "The business model is clearly defined and understood by the team.",
+                    "The business has identified its ideal customer segment.",
+                    "The owner can clearly explain why customers choose this business over competitors.",
+                    "The business has clear monthly, quarterly, and yearly targets.",
+                    "Major decisions are based on data, not only assumptions."
+                ]
+            },
+            {
+                id: 2,
+                title: "2. Sales & Revenue Audit",
+                checkpoints: [
+                    "Monthly sales are tracked by product/service/category.",
+                    "Sales are compared with target every week/month.",
+                    "The business tracks lead source, conversion rate, and lost leads.",
+                    "There is a clear sales process from inquiry to closure.",
+                    "Sales follow-up is documented and monitored.",
+                    "Discounts are approved and tracked properly.",
+                    "Repeat customers and referrals are measured.",
+                    "Average order value / ticket size is monitored."
+                ]
+            },
+            {
+                id: 3,
+                title: "3. Profit & Cash Flow Audit",
+                checkpoints: [
+                    "The owner clearly understands the difference between sales, profit, and cash flow.",
+                    "Monthly profit and loss statement is prepared.",
+                    "Gross profit margin is tracked by product/service/category.",
+                    "Cash inflow and outflow are reviewed weekly.",
+                    "Major expenses are approved before payment.",
+                    "Receivables and pending collections are monitored.",
+                    "Unwanted expenses, wastage, and leakage are reviewed monthly.",
+                    "The business has a cash reserve or emergency fund plan."
+                ]
+            },
+            {
+                id: 4,
+                title: "4. Operations & Process Audit",
+                checkpoints: [
+                    "Daily operations are not fully dependent on the owner.",
+                    "Key processes are documented as SOPs.",
+                    "Staff know exactly how each recurring task must be done.",
+                    "Work handover between departments is clear.",
+                    "Mistakes and repeated operational issues are tracked.",
+                    "There is a system to monitor pending tasks.",
+                    "Customer complaints are recorded and reviewed.",
+                    "The business has a clear opening, closing, and daily review process."
+                ]
+            },
+            {
+                id: 5,
+                title: "5. People, Roles & Accountability Audit",
+                checkpoints: [
+                    "Every employee has a clear job description.",
+                    "KRAs and KPIs are defined for key roles.",
+                    "Staff performance is reviewed monthly or quarterly.",
+                    "Managers are accountable for team performance.",
+                    "Attendance, productivity, and output are tracked.",
+                    "Incentives or rewards are linked to measurable performance.",
+                    "New staff are trained through a structured onboarding process.",
+                    "The business does not depend on one or two key employees only."
+                ]
+            },
+            {
+                id: 6,
+                title: "6. Customer Experience Audit",
+                checkpoints: [
+                    "Customer journey is clearly mapped from inquiry to repeat purchase.",
+                    "Customer complaints are recorded and resolved within a defined timeline.",
+                    "Customer feedback is collected regularly.",
+                    "Service quality is monitored by the owner/manager.",
+                    "Repeat customers are identified and engaged.",
+                    "The business has a customer retention plan.",
+                    "Customer communication is professional and consistent.",
+                    "The brand promise matches actual customer experience."
+                ]
+            },
+            {
+                id: 7,
+                title: "7. Marketing & Brand Audit",
+                checkpoints: [
+                    "The business has a clear marketing strategy, not only random posting.",
+                    "Marketing activities are linked to business objectives.",
+                    "The business knows which channel brings quality leads.",
+                    "Social media content is consistent and business-focused.",
+                    "Offers, campaigns, and promotions are planned in advance.",
+                    "Customer testimonials and reviews are collected and used.",
+                    "Brand identity is consistent across online and offline platforms.",
+                    "Marketing ROI is reviewed monthly."
+                ]
+            },
+            {
+                id: 8,
+                title: "8. Systems, Technology & MIS Audit",
+                checkpoints: [
+                    "The business uses software/ERP/CRM/POS where required.",
+                    "Important data is not scattered across notebooks and WhatsApp only.",
+                    "Monthly MIS reports are prepared and reviewed.",
+                    "The owner can see key numbers in one dashboard.",
+                    "Sales, stock, finance, staff, and customer data are connected.",
+                    "Data entry responsibility is clearly assigned.",
+                    "Reports are used for decision-making.",
+                    "There is backup and access control for important business data."
+                ]
+            },
+            {
+                id: 9,
+                title: "9. Stock, Purchase & Vendor Audit",
+                checkpoints: [
+                    "Stock movement is tracked regularly.",
+                    "Dead stock, slow-moving stock, and fast-moving stock are reviewed.",
+                    "Purchase decisions are based on sales trend and forecast.",
+                    "Vendor rates are compared periodically.",
+                    "Wastage, expiry, damage, and shortage are recorded.",
+                    "Purchase approval limits are defined.",
+                    "Goods receiving is verified against purchase orders/invoices.",
+                    "Inventory reports are reviewed by management."
+                ]
+            },
+            {
+                id: 10,
+                title: "10. Compliance & Risk Audit",
+                checkpoints: [
+                    "Licenses, registrations, and renewals are tracked.",
+                    "Tax, VAT, GST, or corporate tax compliance is reviewed.",
+                    "Employee documents and contracts are properly maintained.",
+                    "Vendor and customer agreements are documented.",
+                    "Cash handling and payment controls are clearly defined.",
+                    "Important approvals are documented.",
+                    "Business risks are reviewed before major decisions.",
+                    "There is a backup plan for key staff, suppliers, and systems."
+                ]
+            },
+            {
+                id: 11,
+                title: "11. Growth & Expansion Readiness Audit",
+                checkpoints: [
+                    "The current business is stable before planning expansion.",
+                    "The business has documented processes that can be replicated.",
+                    "The owner knows the investment required for growth.",
+                    "Expansion decisions are supported by feasibility study.",
+                    "Branch/franchise/unit-level profitability can be tracked separately.",
+                    "The business has capable managers for expansion.",
+                    "The brand, operations, finance, and HR systems can support growth.",
+                    "Expansion will not increase owner dependency."
+                ]
+            },
+            {
+                id: 12,
+                title: "12. Owner Dependency Audit",
+                checkpoints: [
+                    "The business can run smoothly when the owner is absent for 3–5 days.",
+                    "Staff do not call the owner for every small decision.",
+                    "Department heads/managers have clear authority.",
+                    "Important decisions follow an approval matrix.",
+                    "Daily reports reach the owner without repeated follow-up.",
+                    "Problems are escalated through a structured process.",
+                    "The owner spends more time on growth than daily firefighting.",
+                    "The business has second-line leadership."
+                ]
+            }
+        ];
+
+        // Conditional industry add-on structural schema 
+        const addonSectionsData = {
+            retail: {
+                title: "A. Retail / Supermarket / Trading Business Checklist",
+                checkpoints: [
+                    "Category-wise sales and profit are reviewed.",
+                    "Stock ageing and dead stock are monitored.",
+                    "Vendor credit and payment terms are tracked.",
+                    "Shrinkage, damage, and wastage are controlled.",
+                    "Pricing and margin are reviewed regularly."
+                ]
+            },
+            restaurant: {
+                title: "B. Restaurant / Café / QSR Checklist",
+                checkpoints: [
+                    "Food cost percentage is tracked.",
+                    "Recipe costing is documented.",
+                    "Wastage and expiry are recorded daily.",
+                    "Kitchen SOP and service SOP are followed.",
+                    "Dine-in, delivery, and takeaway profitability are reviewed separately."
+                ]
+            },
+            service: {
+                title: "C. Service Business Checklist",
+                checkpoints: [
+                    "Service delivery steps are documented.",
+                    "Pending work and customer follow-up are tracked.",
+                    "Staff productivity is measured.",
+                    "Customer complaints and turnaround time are monitored.",
+                    "Service pricing reflects time, effort, and cost."
+                ]
+            },
+            education: {
+                title: "D. Education / Training Business Checklist",
+                checkpoints: [
+                    "Lead-to-admission conversion is tracked.",
+                    "Batch profitability is reviewed.",
+                    "Trainer performance is measured.",
+                    "Student satisfaction and completion rate are tracked.",
+                    "Course-wise revenue and cost are monitored."
+                ]
+            },
+            manufacturing: {
+                title: "E. Manufacturing / Production Business Checklist",
+                checkpoints: [
+                    "Production cost per unit is calculated.",
+                    "Raw material wastage is tracked.",
+                    "Quality rejection and rework are monitored.",
+                    "Machine downtime is recorded.",
+                    "Production planning is linked to demand forecast."
+                ]
+            },
+            franchise: {
+                title: "F. Franchise / Multi-Branch Business Checklist",
+                checkpoints: [
+                    "Each branch/unit has separate P&L tracking.",
+                    "Branch SOPs are standardized.",
+                    "Brand experience is consistent across units.",
+                    "Branch manager accountability is clearly defined.",
+                    "Franchise/branch performance is reviewed monthly."
+                ]
+            }
+        };
+
+        // Real-time state data tracking selected button valuations
+        let scoresState = {};
+
+        // Build standard checklist interface elements programmatically
+        function renderCoreChecklist() {
+            const container = document.getElementById('coreSectionsSpace');
+            container.innerHTML = '';
+
+            coreSectionsData.forEach(sec => {
+                let sectionHtml = `
+                    <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-5 transition-all">
+                        <div class="flex items-center justify-between border-b border-gray-100 pb-3 mb-4">
+                            <h3 class="text-lg font-bold text-gray-900">${sec.title}</h3>
+                            <div class="text-sm font-semibold bg-blue-50 text-blue-700 px-3 py-1 rounded-md">
+                                Section Total: <span id="total-core-${sec.id}">0</span>
+                            </div>
+                        </div>
+                        <div class="divide-y divide-gray-100">
+                `;
+
+                sec.checkpoints.forEach((cp, idx) => {
+                    const fieldId = `core_${sec.id}_${idx}`;
+                    scoresState[fieldId] = 0; // Initialize standard values to default 0
+
+                    sectionHtml += `
+                        <div class="py-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <p class="text-sm font-medium text-gray-700 max-w-xl">${idx + 1}. ${cp}</p>
+                            <div class="flex items-center gap-1.5 self-start md:self-center">
+                                ${[0, 1, 2, 3].map(v => `
+                                    <button type="button" id="btn-${fieldId}-${v}" onclick="updateScore('${fieldId}', ${v}, 'core', ${sec.id})" 
+                                        class="score-btn w-10 h-10 rounded-lg border border-gray-300 font-bold text-sm transition-all bg-white text-gray-700 hover:bg-gray-50 cursor-pointer ${v === 0 ? 'active' : ''}">
+                                        ${v}
+                                    </button>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                });
+
+                sectionHtml += `</div></div>`;
+                container.insertAdjacentHTML('beforeend', sectionHtml);
+            });
+        }
+
+        // Dynamically append or replace Industry Add-On templates based on choice changes
+        function renderAddOnSection() {
+            const select = document.getElementById('businessTypeSelect');
+            const targetSpace = document.getElementById('addonSectionSpace');
+            const chosenType = select.value;
+
+            // Purge historical local variables storing conflicting business-type scores from main tracker
+            Object.keys(scoresState).forEach(key => {
+                if(key.startsWith('addon_')) delete scoresState[key];
+            });
+
+            if (!chosenType) {
+                targetSpace.innerHTML = `<p class="text-sm text-gray-400 italic py-4 text-center">Please choose an industry from the dropdown menu above to fill out your add-on metrics.</p>`;
+                runGlobalMetricsAggregation();
+                return;
+            }
+
+            const activeDataset = addonSectionsData[chosenType];
+            let addonHtml = `
+                <div class="bg-blue-50/50 border border-blue-200 rounded-xl p-5 mt-4">
+                    <div class="flex items-center justify-between border-b border-blue-200 pb-3 mb-4">
+                        <h3 class="text-base font-bold text-blue-900">${activeDataset.title}</h3>
+                        <div class="text-sm font-bold bg-blue-600 text-white px-3 py-1 rounded-md shadow-sm">
+                            Add-on Total: <span id="total-addon-container">0</span>
+                        </div>
+                    </div>
+                    <div class="divide-y divide-blue-100">
+            `;
+
+            activeDataset.checkpoints.forEach((cp, idx) => {
+                const fieldId = `addon_${chosenType}_${idx}`;
+                scoresState[fieldId] = 0; // Initialize dynamic values to default 0
+
+                addonHtml += `
+                    <div class="py-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                        <p class="text-sm font-semibold text-blue-950 max-w-xl">${idx + 1}. ${cp}</p>
+                        <div class="flex items-center gap-1.5 self-start md:self-center">
+                            ${[0, 1, 2, 3].map(v => `
+                                <button type="button" id="btn-${fieldId}-${v}" onclick="updateScore('${fieldId}', ${v}, 'addon', null)" 
+                                    class="score-btn w-10 h-10 rounded-lg border border-blue-300 font-bold text-sm transition-all bg-white text-blue-900 hover:bg-blue-100 cursor-pointer ${v === 0 ? 'active' : ''}">
+                                    ${v}
+                                </button>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            });
+
+            addonHtml += `</div></div>`;
+            targetSpace.innerHTML = addonHtml;
+            runGlobalMetricsAggregation();
+        }
+
+        // Action updates mapping active classes to selected scores
+        function updateScore(fieldId, value, groupType, sectionId) {
+            // Uncheck previous active button styling inside specific line elements
+            [0, 1, 2, 3].forEach(v => {
+                document.getElementById(`btn-${fieldId}-${v}`).classList.remove('active');
+            });
+            // Assign active target style properties
+            document.getElementById(`btn-${fieldId}-${value}`).classList.add('active');
+
+            // Save updated metrics to tracking dictionary
+            scoresState[fieldId] = value;
+
+            // Recalculate component subsets instantly
+            if(groupType === 'core') {
+                let sectionSum = 0;
+                coreSectionsData.find(s => s.id === sectionId).checkpoints.forEach((_, idx) => {
+                    sectionSum += (scoresState[`core_${sectionId}_${idx}`] || 0);
+                });
+                document.getElementById(`total-core-${sectionId}`).innerText = sectionSum;
+            } else if (groupType === 'addon') {
+                let addonSum = 0;
+                const chosenType = document.getElementById('businessTypeSelect').value;
+                if(chosenType && addonSectionsData[chosenType]) {
+                    addonSectionsData[chosenType].checkpoints.forEach((_, idx) => {
+                        addonSum += (scoresState[`addon_${chosenType}_${idx}`] || 0);
+                    });
+                }
+                const element = document.getElementById('total-addon-container');
+                if(element) element.innerText = addonSum;
+            }
+
+            runGlobalMetricsAggregation();
+        }
+
+        // Live math runtime compilation
+        function runGlobalMetricsAggregation() {
+            let coreTotal = 0;
+            let addonTotal = 0;
+            const chosenType = document.getElementById('businessTypeSelect').value;
+
+            // Track Core Matrix
+            coreSectionsData.forEach(sec => {
+                sec.checkpoints.forEach((_, idx) => {
+                    coreTotal += (scoresState[`core_${sec.id}_${idx}`] || 0);
+                });
+            });
+
+            // Track Active Custom Add-on
+            if (chosenType && addonSectionsData[chosenType]) {
+                addonSectionsData[chosenType].checkpoints.forEach((_, idx) => {
+                    addonTotal += (scoresState[`addon_${chosenType}_${idx}`] || 0);
+                });
+            }
+
+            const grandTotal = coreTotal + addonTotal;
+
+            // Render live totals on floating tracker
+            document.getElementById('liveCoreTotal').innerText = coreTotal;
+            document.getElementById('liveAddonTotal').innerText = addonTotal;
+            document.getElementById('liveGrandTotal').innerText = grandTotal;
+
+            return grandTotal;
+        }
+
+        // Build and display final calculation evaluations modal matrix
+        function calculateFinalResult() {
+            const finalScore = runGlobalMetricsAggregation();
+            let condition = "";
+            let meaning = "";
+
+            // Conditional evaluation routing mapping strict checklist directives
+            if (finalScore >= 0 && finalScore <= 80) {
+                condition = "High Risk";
+                meaning = "Business depends heavily on owner, weak systems, poor visibility. Immediate audit recommended.";
+            } else if (finalScore >= 81 && finalScore <= 160) {
+                condition = "Unstructured Growth";
+                meaning = "Business is running, but control, reporting, and accountability are weak.";
+            } else if (finalScore >= 161 && finalScore <= 240) {
+                condition = "Developing System";
+                meaning = "Some systems exist, but consistency and review are missing.";
+            } else if (finalScore >= 241 && finalScore <= 320) {
+                condition = "Controlled Business";
+                meaning = "Good structure, but still needs improvement for scale.";
+            } else if (finalScore >= 321) {
+                condition = "Scale-Ready Business";
+                meaning = "Strong systems, better control, and growth readiness.";
+            }
+
+            // Print answers into visibility containers
+            document.getElementById('modalScore').innerText = finalScore;
+            document.getElementById('modalCondition').innerText = condition;
+            document.getElementById('modalMeaning').innerText = meaning;
+
+            // Show result window smoothly
+            const targetModal = document.getElementById('resultModal');
+            targetModal.classList.remove('hidden');
+            targetModal.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Initialize elements immediately upon initial viewport load 
+        window.onload = function() {
+            renderCoreChecklist();
+        };
+    </script>
+</body>
+</html>
